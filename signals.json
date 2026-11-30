@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "GBPUSD",
+   "symbol": "GBPJPY",
    "direction": -1,
-   "price": 1.3064552545547485,
-   "tp": 1.3047740279518325,
-   "sl": 1.3074639905164982,
-   "entry_ts": 1796036400,
-   "expiry_ts": 1796040000,
-   "confidence": 39.3
+   "price": 208.45399475097656,
+   "tp": 208.15476525203115,
+   "sl": 208.6335324503438,
+   "entry_ts": 1796040900,
+   "expiry_ts": 1796044500,
+   "confidence": 43.5
   }
  ],
  "closed": [
@@ -774,6 +774,13 @@
    "result": "expired",
    "pnl": 0.06,
    "entry_ts": 1796031900
+  },
+  {
+   "symbol": "GBPUSD",
+   "direction": -1,
+   "result": "expired",
+   "pnl": 0.008,
+   "entry_ts": 1796036400
   }
  ]
 }
