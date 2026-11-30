@@ -3,12 +3,12 @@
   {
    "symbol": "AUDUSD",
    "direction": -1,
-   "price": 0.6629541516304016,
-   "tp": 0.662091560728508,
-   "sl": 0.6634717061715377,
-   "entry_ts": 1796024700,
-   "expiry_ts": 1796028300,
-   "confidence": 40.5
+   "price": 0.6621201038360596,
+   "tp": 0.6612131066860757,
+   "sl": 0.6626643021260499,
+   "entry_ts": 1796031900,
+   "expiry_ts": 1796035500,
+   "confidence": 35.3
   }
  ],
  "closed": [
@@ -760,6 +760,13 @@
    "result": "win",
    "pnl": 0.078,
    "entry_ts": 1796002200
+  },
+  {
+   "symbol": "AUDUSD",
+   "direction": -1,
+   "result": "expired",
+   "pnl": 0.04,
+   "entry_ts": 1796024700
   }
  ]
 }
