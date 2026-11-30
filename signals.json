@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "AUDUSD",
+   "direction": -1,
+   "price": 0.6629541516304016,
+   "tp": 0.662091560728508,
+   "sl": 0.6634717061715377,
+   "entry_ts": 1796024700,
+   "expiry_ts": 1796028300,
+   "confidence": 40.5
+  }
+ ],
  "closed": [
   {
    "symbol": "GBPJPY",
