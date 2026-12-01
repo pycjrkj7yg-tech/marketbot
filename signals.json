@@ -1,16 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "EURJPY",
-   "direction": 1,
-   "price": 174.5959930419922,
-   "tp": 174.9091841998145,
-   "sl": 174.4080783472988,
-   "entry_ts": 1796150700,
-   "expiry_ts": 1796154300,
-   "confidence": 43.4
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "GBPJPY",
@@ -830,6 +819,13 @@
    "result": "expired",
    "pnl": -0.088,
    "entry_ts": 1796143500
+  },
+  {
+   "symbol": "EURJPY",
+   "direction": 1,
+   "result": "expired",
+   "pnl": 0.08,
+   "entry_ts": 1796150700
   }
  ]
 }
