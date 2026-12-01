@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "USDJPY",
+   "symbol": "XAUUSD",
    "direction": 1,
-   "price": 159.88900756835938,
-   "tp": 160.01898549254557,
-   "sl": 159.81102081384765,
-   "entry_ts": 1796106600,
-   "expiry_ts": 1796110200,
-   "confidence": 37.4
+   "price": 3678.300048828125,
+   "tp": 3700.8294315485846,
+   "sl": 3664.7824191958493,
+   "entry_ts": 1796116500,
+   "expiry_ts": 1796120100,
+   "confidence": 46.5
   }
  ],
  "closed": [
@@ -809,6 +809,13 @@
    "result": "expired",
    "pnl": 0.148,
    "entry_ts": 1796098500
+  },
+  {
+   "symbol": "USDJPY",
+   "direction": 1,
+   "result": "expired",
+   "pnl": -0.018,
+   "entry_ts": 1796106600
   }
  ]
 }
