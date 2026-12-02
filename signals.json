@@ -1,16 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "USDJPY",
-   "direction": 1,
-   "price": 160.9709930419922,
-   "tp": 161.17349990269332,
-   "sl": 160.8494889255715,
-   "entry_ts": 1796200200,
-   "expiry_ts": 1796203800,
-   "confidence": 41.5
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "GBPJPY",
@@ -851,6 +840,13 @@
    "result": "unknown",
    "pnl": 0.0,
    "entry_ts": 1796182200
+  },
+  {
+   "symbol": "USDJPY",
+   "direction": 1,
+   "result": "win",
+   "pnl": 0.126,
+   "entry_ts": 1796200200
   }
  ]
 }
