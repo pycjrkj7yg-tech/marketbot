@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "XAUUSD",
+   "direction": 1,
+   "price": 3786.0,
+   "tp": 3812.2945595196243,
+   "sl": 3770.2232642882254,
+   "entry_ts": 1796328000,
+   "expiry_ts": 1796331600,
+   "confidence": 42.5
+  }
+ ],
  "closed": [
   {
    "symbol": "GBPJPY",
