@@ -1,16 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "XAUUSD",
-   "direction": 1,
-   "price": 3693.39990234375,
-   "tp": 3716.83589995815,
-   "sl": 3679.33830377511,
-   "entry_ts": 1796265000,
-   "expiry_ts": 1796268600,
-   "confidence": 59.4
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "GBPJPY",
@@ -865,6 +854,13 @@
    "result": "expired",
    "pnl": -0.047,
    "entry_ts": 1796234400
+  },
+  {
+   "symbol": "XAUUSD",
+   "direction": 1,
+   "result": "expired",
+   "pnl": -0.135,
+   "entry_ts": 1796265000
   }
  ]
 }
