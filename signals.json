@@ -1,16 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "EURUSD",
-   "direction": -1,
-   "price": 1.07991361618042,
-   "tp": 1.0784333465813196,
-   "sl": 1.08080177793988,
-   "entry_ts": 1796382900,
-   "expiry_ts": 1796386500,
-   "confidence": 36.0
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "GBPJPY",
@@ -921,6 +910,13 @@
    "result": "loss",
    "pnl": -0.109,
    "entry_ts": 1796378400
+  },
+  {
+   "symbol": "EURUSD",
+   "direction": -1,
+   "result": "loss",
+   "pnl": -0.082,
+   "entry_ts": 1796382900
   }
  ]
 }
