@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "AUDUSD",
+   "symbol": "NZDUSD",
    "direction": -1,
-   "price": 0.6604583859443665,
-   "tp": 0.6596161346399151,
-   "sl": 0.6609637367270373,
-   "entry_ts": 1796361300,
-   "expiry_ts": 1796364900,
-   "confidence": 57.3
+   "price": 0.538155198097229,
+   "tp": 0.5374628717761691,
+   "sl": 0.538570593889865,
+   "entry_ts": 1796366700,
+   "expiry_ts": 1796370300,
+   "confidence": 43.1
   }
  ],
  "closed": [
@@ -893,6 +893,13 @@
    "result": "loss",
    "pnl": -0.417,
    "entry_ts": 1796328000
+  },
+  {
+   "symbol": "AUDUSD",
+   "direction": -1,
+   "result": "win",
+   "pnl": 0.128,
+   "entry_ts": 1796361300
   }
  ]
 }
