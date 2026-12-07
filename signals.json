@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "XAUUSD",
+   "symbol": "EURUSD",
    "direction": 1,
-   "price": 3816.5,
-   "tp": 3840.2868455849207,
-   "sl": 3802.2278926490476,
-   "entry_ts": 1796636700,
-   "expiry_ts": 1796640300,
-   "confidence": 44.6
+   "price": 1.0866022109985352,
+   "tp": 1.0878834672277007,
+   "sl": 1.0858334572610358,
+   "entry_ts": 1796641200,
+   "expiry_ts": 1796644800,
+   "confidence": 52.0
   }
  ],
  "closed": [
@@ -942,6 +942,13 @@
    "result": "expired",
    "pnl": -0.033,
    "entry_ts": 1796606100
+  },
+  {
+   "symbol": "XAUUSD",
+   "direction": 1,
+   "result": "loss",
+   "pnl": -0.374,
+   "entry_ts": 1796636700
   }
  ]
 }
