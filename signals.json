@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "NZDUSD",
+   "symbol": "EURJPY",
    "direction": 1,
-   "price": 0.5407451391220093,
-   "tp": 0.5414516159102876,
-   "sl": 0.5403212530490423,
-   "entry_ts": 1796704200,
-   "expiry_ts": 1796707800,
-   "confidence": 38.4
+   "price": 174.56500244140625,
+   "tp": 174.8028028193646,
+   "sl": 174.42232221463127,
+   "entry_ts": 1796745600,
+   "expiry_ts": 1796749200,
+   "confidence": 36.1
   }
  ],
  "closed": [
@@ -956,6 +956,13 @@
    "result": "win",
    "pnl": 0.118,
    "entry_ts": 1796641200
+  },
+  {
+   "symbol": "NZDUSD",
+   "direction": 1,
+   "result": "loss",
+   "pnl": -0.078,
+   "entry_ts": 1796704200
   }
  ]
 }
