@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "NZDUSD",
+   "direction": 1,
+   "price": 0.5331342816352844,
+   "tp": 0.5340027097735536,
+   "sl": 0.532613224752323,
+   "entry_ts": 1797512400,
+   "expiry_ts": 1797516000,
+   "confidence": 35.1
+  }
+ ],
  "closed": [
   {
    "symbol": "GBPJPY",
