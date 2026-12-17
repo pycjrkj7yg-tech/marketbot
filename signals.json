@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "NZDUSD",
+   "symbol": "XAUUSD",
    "direction": 1,
-   "price": 0.5331342816352844,
-   "tp": 0.5340027097735536,
-   "sl": 0.532613224752323,
-   "entry_ts": 1797512400,
-   "expiry_ts": 1797516000,
-   "confidence": 35.1
+   "price": 3733.10009765625,
+   "tp": 3755.112857755271,
+   "sl": 3719.8924415968377,
+   "entry_ts": 1797532200,
+   "expiry_ts": 1797535800,
+   "confidence": 67.1
   }
  ],
  "closed": [
@@ -1005,6 +1005,13 @@
    "result": "expired",
    "pnl": 0.043,
    "entry_ts": 1797444000
+  },
+  {
+   "symbol": "NZDUSD",
+   "direction": 1,
+   "result": "expired",
+   "pnl": -0.075,
+   "entry_ts": 1797512400
   }
  ]
 }
