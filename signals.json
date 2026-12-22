@@ -1,16 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "NZDUSD",
-   "direction": 1,
-   "price": 0.5373166799545288,
-   "tp": 0.5378491601342928,
-   "sl": 0.5369971918466704,
-   "entry_ts": 1797897600,
-   "expiry_ts": 1797901200,
-   "confidence": 41.1
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "GBPJPY",
@@ -1054,6 +1043,13 @@
    "result": "expired",
    "pnl": 0.161,
    "entry_ts": 1797837300
+  },
+  {
+   "symbol": "NZDUSD",
+   "direction": 1,
+   "result": "loss",
+   "pnl": -0.059,
+   "entry_ts": 1797897600
   }
  ]
 }
