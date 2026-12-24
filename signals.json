@@ -1,16 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "USDCHF",
-   "direction": -1,
-   "price": 0.8642500042915344,
-   "tp": 0.8633145082000045,
-   "sl": 0.8648113019464524,
-   "entry_ts": 1798077600,
-   "expiry_ts": 1798081200,
-   "confidence": 46.1
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "GBPJPY",
@@ -1068,6 +1057,13 @@
    "result": "expired",
    "pnl": 0.044,
    "entry_ts": 1798060500
+  },
+  {
+   "symbol": "USDCHF",
+   "direction": -1,
+   "result": "expired",
+   "pnl": 0.04,
+   "entry_ts": 1798077600
   }
  ]
 }
