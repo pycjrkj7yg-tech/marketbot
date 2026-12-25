@@ -4,10 +4,10 @@
    "symbol": "AUDUSD",
    "direction": -1,
    "price": 0.6525711417198181,
-   "tp": 0.6525204474396324,
-   "sl": 0.6526015582879295,
-   "entry_ts": 1798216200,
-   "expiry_ts": 1798219800,
+   "tp": 0.6525544620015719,
+   "sl": 0.6525811495507658,
+   "entry_ts": 1798235100,
+   "expiry_ts": 1798238700,
    "confidence": NaN
   }
  ],
@@ -1082,6 +1082,13 @@
    "result": "loss",
    "pnl": -0.042,
    "entry_ts": 1798129800
+  },
+  {
+   "symbol": "AUDUSD",
+   "direction": -1,
+   "result": "expired",
+   "pnl": -0.0,
+   "entry_ts": 1798216200
   }
  ]
 }
