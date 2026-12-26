@@ -1,16 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "AUDUSD",
-   "direction": -1,
-   "price": 0.6525711417198181,
-   "tp": 0.6525544620015719,
-   "sl": 0.6525811495507658,
-   "entry_ts": 1798235100,
-   "expiry_ts": 1798238700,
-   "confidence": NaN
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "GBPJPY",
@@ -1089,6 +1078,13 @@
    "result": "expired",
    "pnl": -0.0,
    "entry_ts": 1798216200
+  },
+  {
+   "symbol": "AUDUSD",
+   "direction": -1,
+   "result": "expired",
+   "pnl": -0.0,
+   "entry_ts": 1798235100
   }
  ]
 }
