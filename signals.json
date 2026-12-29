@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "USDCHF",
-   "direction": 1,
-   "price": 0.8660100102424622,
-   "tp": 0.8671015968398793,
-   "sl": 0.8653550582840118,
-   "entry_ts": 1798515900,
-   "expiry_ts": 1798519500,
-   "confidence": 41.2
+   "symbol": "XAUUSD",
+   "direction": -1,
+   "price": 3604.60009765625,
+   "tp": 3587.927534953307,
+   "sl": 3614.603635278016,
+   "entry_ts": 1798547400,
+   "expiry_ts": 1798551000,
+   "confidence": 42.1
   }
  ],
  "closed": [
@@ -1096,6 +1096,13 @@
    "result": "expired",
    "pnl": -0.0,
    "entry_ts": 1798235100
+  },
+  {
+   "symbol": "USDCHF",
+   "direction": 1,
+   "result": "loss",
+   "pnl": -0.076,
+   "entry_ts": 1798515900
   }
  ]
 }
