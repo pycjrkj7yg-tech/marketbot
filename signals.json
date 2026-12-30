@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "EURJPY",
+   "direction": -1,
+   "price": 172.2050018310547,
+   "tp": 171.93982677808202,
+   "sl": 172.3641068628383,
+   "entry_ts": 1798648200,
+   "expiry_ts": 1798651800,
+   "confidence": 36.2
+  }
+ ],
  "closed": [
   {
    "symbol": "GBPJPY",
