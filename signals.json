@@ -1,14 +1,14 @@
 {
  "open": [
   {
-   "symbol": "AUDUSD",
-   "direction": -1,
-   "price": 0.6477103233337402,
-   "tp": 0.6466635394757402,
-   "sl": 0.6483383936485403,
-   "entry_ts": 1798742700,
-   "expiry_ts": 1798746300,
-   "confidence": 37.2
+   "symbol": "USDCAD",
+   "direction": 1,
+   "price": 1.4464000463485718,
+   "tp": 1.4493135511788247,
+   "sl": 1.44465194345042,
+   "entry_ts": 1798763400,
+   "expiry_ts": 1798767000,
+   "confidence": 44.2
   }
  ],
  "closed": [
@@ -1124,6 +1124,13 @@
    "result": "expired",
    "pnl": 0.028,
    "entry_ts": 1798648200
+  },
+  {
+   "symbol": "AUDUSD",
+   "direction": -1,
+   "result": "expired",
+   "pnl": -0.019,
+   "entry_ts": 1798742700
   }
  ]
 }
